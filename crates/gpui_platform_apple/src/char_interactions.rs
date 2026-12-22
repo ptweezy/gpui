@@ -996,10 +996,10 @@ mod tests {
 
         let both = [1, 12, ADVANCE, ADVANCE, 1, 18, 1, 1, A, 1, B, 50, 0];
         assert_eq!(pairs(b"GPOS", &gpos(PAIRS, &both)), joined("ab"));
-        let cursive = [1, 14, 2, 0, 0, 0, 0, 1, 2, A, B];
+        let cursive = [1, 14, 2, 0, 0, 0, 0, 1, 2, X, Y];
         assert_eq!(
             pairs(b"GPOS", &gpos(CURSIVE, &cursive)),
-            joined("aa ab ba bb")
+            joined("xx xy yx yy")
         );
         let kern = table(&[0, 1, 0, 20, 1, 1, 6, 0, 0, A, B, 50]);
         assert_eq!(pairs(b"kern", &kern), joined("ab"));
